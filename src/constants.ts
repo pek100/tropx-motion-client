@@ -1,5 +1,5 @@
 /** WebSocket server connection URL */
-export const WS_URL = 'ws://localhost:8080' as const;
+export const WS_URL = 'ws://localhost:9080' as const;
 
 /** Decimal precision for angle calculations */
 export const ANGLE_PRECISION = 1 as const;
